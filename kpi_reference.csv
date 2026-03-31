@@ -1,0 +1,7 @@
+metric,definition
+Headcount,Unique active employees in selected pay periods
+Turnover %,Employees marked terminated next month divided by active headcount
+Absenteeism %,Absence hours divided by scheduled hours
+Overtime %,Overtime hours divided by worked hours
+Labour Cost,Total gross pay across selected employees and periods
+Payroll QA Exceptions,Rows with anomaly flags other than None

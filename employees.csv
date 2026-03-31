@@ -1,0 +1,181 @@
+employee_id,employee_name,department,location,employment_type,award_code,base_hourly_rate,hire_date
+E0001,Employee 001,HR,Melbourne CBD,Part-time,Clerks Award,31.94,2022-09-01
+E0002,Employee 002,HR,Melbourne CBD,Full-time,MA000021,38.27,2022-03-01
+E0003,Employee 003,Operations,Richmond,Full-time,Clerks Award,29.32,2023-01-01
+E0004,Employee 004,Retail,Richmond,Full-time,Retail Award,34.82,2022-11-01
+E0005,Employee 005,Customer Support,Melbourne CBD,Full-time,Clerks Award,38.16,2022-07-01
+E0006,Employee 006,Logistics,Richmond,Casual,Clerks Award,36.24,2022-03-01
+E0007,Employee 007,Finance,Docklands,Casual,Clerks Award,29.95,2023-07-01
+E0008,Employee 008,Finance,Melbourne CBD,Full-time,Clerks Award,36.94,2023-07-01
+E0009,Employee 009,Sales,Docklands,Full-time,Clerks Award,32.34,2025-05-01
+E0010,Employee 010,Retail,Melbourne CBD,Full-time,Retail Award,29.4,2025-08-01
+E0011,Employee 011,Finance,Richmond,Full-time,Hospitality Award,30.45,2024-06-01
+E0012,Employee 012,Customer Support,Docklands,Part-time,MA000021,37.8,2025-08-01
+E0013,Employee 013,Sales,Richmond,Full-time,MA000021,41.51,2023-09-01
+E0014,Employee 014,Customer Support,Docklands,Casual,Clerks Award,35.81,2025-10-01
+E0015,Employee 015,Retail,Southbank,Full-time,Hospitality Award,37.15,2024-06-01
+E0016,Employee 016,Customer Support,Richmond,Part-time,Clerks Award,35.47,2025-12-01
+E0017,Employee 017,Finance,Richmond,Full-time,Retail Award,35.98,2024-09-01
+E0018,Employee 018,Operations,Richmond,Casual,MA000021,32.14,2022-11-01
+E0019,Employee 019,Finance,Docklands,Full-time,Clerks Award,40.95,2024-10-01
+E0020,Employee 020,Finance,Docklands,Full-time,MA000021,40.09,2025-08-01
+E0021,Employee 021,Sales,Melbourne CBD,Full-time,Hospitality Award,32.35,2024-06-01
+E0022,Employee 022,HR,Melbourne CBD,Full-time,MA000021,37.01,2022-12-01
+E0023,Employee 023,Sales,Southbank,Casual,Hospitality Award,33.08,2023-01-01
+E0024,Employee 024,Customer Support,Melbourne CBD,Full-time,MA000021,40.9,2024-10-01
+E0025,Employee 025,Finance,Southbank,Full-time,Retail Award,35.36,2023-08-01
+E0026,Employee 026,Operations,Richmond,Full-time,Clerks Award,29.95,2025-11-01
+E0027,Employee 027,Sales,Richmond,Part-time,Clerks Award,38.19,2022-09-01
+E0028,Employee 028,Finance,Southbank,Full-time,Clerks Award,36.28,2023-02-01
+E0029,Employee 029,HR,Richmond,Casual,Clerks Award,36.8,2024-05-01
+E0030,Employee 030,Operations,Southbank,Full-time,Clerks Award,29.25,2024-12-01
+E0031,Employee 031,Finance,Melbourne CBD,Full-time,Clerks Award,36.57,2023-03-01
+E0032,Employee 032,Operations,Richmond,Full-time,MA000021,33.33,2025-07-01
+E0033,Employee 033,Retail,Richmond,Part-time,Retail Award,34.94,2025-01-01
+E0034,Employee 034,Retail,Richmond,Part-time,MA000021,32.67,2022-07-01
+E0035,Employee 035,Customer Support,Melbourne CBD,Full-time,Retail Award,33.56,2025-08-01
+E0036,Employee 036,Operations,Southbank,Full-time,Retail Award,34.76,2023-04-01
+E0037,Employee 037,Retail,Southbank,Full-time,Retail Award,28.65,2024-06-01
+E0038,Employee 038,Sales,Melbourne CBD,Full-time,MA000021,42.06,2024-12-01
+E0039,Employee 039,Operations,Southbank,Full-time,Hospitality Award,28.15,2022-06-01
+E0040,Employee 040,Retail,Southbank,Full-time,Retail Award,34.78,2022-04-01
+E0041,Employee 041,Logistics,Docklands,Full-time,Clerks Award,40.12,2024-06-01
+E0042,Employee 042,Logistics,Richmond,Part-time,Hospitality Award,35.83,2025-07-01
+E0043,Employee 043,Retail,Melbourne CBD,Full-time,Clerks Award,29.7,2025-12-01
+E0044,Employee 044,HR,Southbank,Full-time,Clerks Award,34.72,2024-10-01
+E0045,Employee 045,Operations,Melbourne CBD,Full-time,MA000021,32.6,2025-03-01
+E0046,Employee 046,HR,Southbank,Full-time,MA000021,43.18,2025-01-01
+E0047,Employee 047,Finance,Docklands,Part-time,Hospitality Award,32.19,2025-02-01
+E0048,Employee 048,Customer Support,Southbank,Part-time,Clerks Award,31.86,2024-02-01
+E0049,Employee 049,HR,Melbourne CBD,Full-time,Hospitality Award,37.29,2022-05-01
+E0050,Employee 050,Logistics,Southbank,Full-time,Hospitality Award,29.0,2024-11-01
+E0051,Employee 051,Finance,Docklands,Casual,Clerks Award,39.57,2023-04-01
+E0052,Employee 052,Customer Support,Melbourne CBD,Casual,Clerks Award,37.44,2025-04-01
+E0053,Employee 053,HR,Docklands,Full-time,MA000021,39.29,2022-09-01
+E0054,Employee 054,Operations,Southbank,Part-time,MA000021,32.18,2023-07-01
+E0055,Employee 055,HR,Richmond,Part-time,Retail Award,34.68,2024-09-01
+E0056,Employee 056,Customer Support,Docklands,Casual,MA000021,31.29,2024-04-01
+E0057,Employee 057,Operations,Southbank,Part-time,Clerks Award,36.65,2023-05-01
+E0058,Employee 058,HR,Melbourne CBD,Part-time,Retail Award,32.05,2022-08-01
+E0059,Employee 059,HR,Southbank,Full-time,MA000021,41.68,2025-02-01
+E0060,Employee 060,Logistics,Docklands,Full-time,Clerks Award,39.79,2022-03-01
+E0061,Employee 061,Retail,Richmond,Part-time,Hospitality Award,31.54,2024-12-01
+E0062,Employee 062,Finance,Southbank,Casual,MA000021,33.31,2022-11-01
+E0063,Employee 063,Logistics,Southbank,Part-time,Clerks Award,32.99,2024-03-01
+E0064,Employee 064,Customer Support,Richmond,Part-time,Clerks Award,33.59,2022-03-01
+E0065,Employee 065,Retail,Southbank,Casual,Clerks Award,33.2,2023-03-01
+E0066,Employee 066,Operations,Docklands,Full-time,Hospitality Award,30.79,2022-05-01
+E0067,Employee 067,Customer Support,Docklands,Full-time,Hospitality Award,37.81,2024-11-01
+E0068,Employee 068,Operations,Melbourne CBD,Casual,Clerks Award,31.14,2023-05-01
+E0069,Employee 069,Operations,Melbourne CBD,Full-time,Hospitality Award,35.86,2024-04-01
+E0070,Employee 070,Logistics,Melbourne CBD,Full-time,MA000021,30.62,2024-04-01
+E0071,Employee 071,Finance,Southbank,Full-time,MA000021,40.07,2025-12-01
+E0072,Employee 072,Customer Support,Docklands,Casual,Retail Award,35.29,2025-04-01
+E0073,Employee 073,HR,Richmond,Part-time,MA000021,34.2,2023-08-01
+E0074,Employee 074,Customer Support,Richmond,Full-time,Retail Award,28.15,2024-03-01
+E0075,Employee 075,HR,Melbourne CBD,Full-time,MA000021,37.97,2024-02-01
+E0076,Employee 076,Customer Support,Docklands,Full-time,Clerks Award,35.96,2025-06-01
+E0077,Employee 077,Logistics,Southbank,Part-time,Retail Award,31.6,2025-12-01
+E0078,Employee 078,HR,Melbourne CBD,Full-time,Clerks Award,36.6,2023-10-01
+E0079,Employee 079,Sales,Southbank,Full-time,MA000021,34.35,2023-01-01
+E0080,Employee 080,Operations,Richmond,Casual,Clerks Award,36.34,2022-05-01
+E0081,Employee 081,Logistics,Richmond,Full-time,MA000021,40.06,2024-01-01
+E0082,Employee 082,Logistics,Richmond,Part-time,Clerks Award,29.07,2022-07-01
+E0083,Employee 083,Retail,Southbank,Casual,Clerks Award,35.22,2022-04-01
+E0084,Employee 084,Sales,Docklands,Full-time,Clerks Award,34.58,2024-10-01
+E0085,Employee 085,Sales,Richmond,Part-time,MA000021,40.07,2024-09-01
+E0086,Employee 086,Sales,Richmond,Full-time,MA000021,32.23,2024-07-01
+E0087,Employee 087,Customer Support,Richmond,Casual,MA000021,33.88,2024-10-01
+E0088,Employee 088,HR,Docklands,Full-time,Clerks Award,37.56,2023-04-01
+E0089,Employee 089,Customer Support,Richmond,Full-time,Clerks Award,30.66,2023-03-01
+E0090,Employee 090,HR,Richmond,Full-time,Clerks Award,33.98,2023-10-01
+E0091,Employee 091,Logistics,Melbourne CBD,Casual,Clerks Award,33.67,2025-02-01
+E0092,Employee 092,Sales,Docklands,Full-time,MA000021,36.68,2023-11-01
+E0093,Employee 093,Sales,Southbank,Casual,Retail Award,34.52,2024-11-01
+E0094,Employee 094,Logistics,Richmond,Full-time,Clerks Award,29.35,2023-10-01
+E0095,Employee 095,HR,Melbourne CBD,Full-time,Clerks Award,30.53,2025-04-01
+E0096,Employee 096,Logistics,Southbank,Part-time,Hospitality Award,28.84,2024-04-01
+E0097,Employee 097,Sales,Richmond,Full-time,Retail Award,30.41,2023-02-01
+E0098,Employee 098,Customer Support,Docklands,Casual,Retail Award,29.5,2024-03-01
+E0099,Employee 099,Sales,Southbank,Full-time,Clerks Award,35.47,2023-11-01
+E0100,Employee 100,HR,Southbank,Casual,Clerks Award,29.48,2022-02-01
+E0101,Employee 101,Retail,Melbourne CBD,Part-time,MA000021,33.34,2024-07-01
+E0102,Employee 102,Finance,Southbank,Full-time,MA000021,33.59,2023-12-01
+E0103,Employee 103,Finance,Docklands,Part-time,Hospitality Award,29.15,2022-11-01
+E0104,Employee 104,Operations,Richmond,Casual,Hospitality Award,33.76,2024-01-01
+E0105,Employee 105,HR,Melbourne CBD,Part-time,Clerks Award,38.97,2023-04-01
+E0106,Employee 106,HR,Melbourne CBD,Casual,MA000021,38.41,2022-08-01
+E0107,Employee 107,Customer Support,Docklands,Part-time,Retail Award,27.62,2025-06-01
+E0108,Employee 108,Operations,Richmond,Casual,MA000021,31.48,2023-12-01
+E0109,Employee 109,HR,Docklands,Full-time,Clerks Award,35.26,2025-06-01
+E0110,Employee 110,Finance,Docklands,Full-time,MA000021,36.77,2024-04-01
+E0111,Employee 111,Customer Support,Southbank,Casual,MA000021,31.21,2024-05-01
+E0112,Employee 112,Sales,Richmond,Part-time,Retail Award,30.41,2022-02-01
+E0113,Employee 113,Sales,Docklands,Full-time,Retail Award,30.19,2023-05-01
+E0114,Employee 114,Customer Support,Southbank,Part-time,MA000021,33.87,2022-01-01
+E0115,Employee 115,Operations,Richmond,Full-time,Clerks Award,35.66,2023-04-01
+E0116,Employee 116,HR,Southbank,Full-time,MA000021,30.24,2023-07-01
+E0117,Employee 117,Logistics,Docklands,Full-time,Hospitality Award,33.82,2024-07-01
+E0118,Employee 118,Logistics,Docklands,Full-time,MA000021,34.93,2024-06-01
+E0119,Employee 119,Customer Support,Southbank,Full-time,Clerks Award,31.31,2022-08-01
+E0120,Employee 120,Retail,Docklands,Full-time,Clerks Award,37.7,2024-10-01
+E0121,Employee 121,Operations,Melbourne CBD,Full-time,MA000021,35.05,2023-08-01
+E0122,Employee 122,HR,Docklands,Full-time,Retail Award,35.77,2024-12-01
+E0123,Employee 123,HR,Melbourne CBD,Part-time,MA000021,40.54,2022-07-01
+E0124,Employee 124,Finance,Docklands,Full-time,Clerks Award,33.09,2022-04-01
+E0125,Employee 125,Sales,Melbourne CBD,Casual,Retail Award,30.61,2022-05-01
+E0126,Employee 126,Retail,Melbourne CBD,Full-time,Clerks Award,32.65,2023-04-01
+E0127,Employee 127,Finance,Richmond,Part-time,MA000021,41.07,2023-03-01
+E0128,Employee 128,Logistics,Docklands,Full-time,MA000021,38.24,2024-04-01
+E0129,Employee 129,Finance,Southbank,Part-time,Hospitality Award,35.4,2023-02-01
+E0130,Employee 130,Customer Support,Southbank,Full-time,Hospitality Award,29.74,2022-05-01
+E0131,Employee 131,Operations,Southbank,Part-time,Retail Award,31.23,2022-03-01
+E0132,Employee 132,Customer Support,Southbank,Part-time,MA000021,36.36,2025-08-01
+E0133,Employee 133,Customer Support,Richmond,Part-time,MA000021,39.26,2023-01-01
+E0134,Employee 134,Operations,Melbourne CBD,Part-time,Retail Award,35.18,2022-10-01
+E0135,Employee 135,Operations,Docklands,Full-time,Clerks Award,37.99,2025-01-01
+E0136,Employee 136,Logistics,Richmond,Part-time,Clerks Award,37.4,2023-06-01
+E0137,Employee 137,Logistics,Docklands,Full-time,Clerks Award,34.18,2023-09-01
+E0138,Employee 138,Operations,Melbourne CBD,Casual,Clerks Award,39.03,2025-01-01
+E0139,Employee 139,Sales,Richmond,Full-time,Hospitality Award,28.4,2022-12-01
+E0140,Employee 140,Finance,Richmond,Casual,Hospitality Award,29.81,2025-02-01
+E0141,Employee 141,HR,Docklands,Casual,MA000021,36.58,2024-03-01
+E0142,Employee 142,Customer Support,Richmond,Casual,Hospitality Award,31.3,2025-09-01
+E0143,Employee 143,Customer Support,Richmond,Full-time,Hospitality Award,35.6,2022-03-01
+E0144,Employee 144,Operations,Melbourne CBD,Full-time,Clerks Award,40.64,2024-02-01
+E0145,Employee 145,HR,Docklands,Full-time,MA000021,30.76,2024-10-01
+E0146,Employee 146,Finance,Docklands,Part-time,MA000021,40.64,2023-02-01
+E0147,Employee 147,Finance,Melbourne CBD,Full-time,Clerks Award,39.57,2024-08-01
+E0148,Employee 148,Operations,Docklands,Part-time,MA000021,33.35,2022-11-01
+E0149,Employee 149,Finance,Richmond,Full-time,Clerks Award,31.7,2022-08-01
+E0150,Employee 150,Operations,Docklands,Full-time,Hospitality Award,37.33,2023-07-01
+E0151,Employee 151,Logistics,Southbank,Casual,MA000021,33.41,2024-12-01
+E0152,Employee 152,Logistics,Melbourne CBD,Part-time,Clerks Award,37.96,2022-09-01
+E0153,Employee 153,Customer Support,Docklands,Casual,MA000021,34.76,2024-09-01
+E0154,Employee 154,Sales,Richmond,Part-time,Clerks Award,39.05,2025-02-01
+E0155,Employee 155,Sales,Richmond,Full-time,Clerks Award,33.14,2024-12-01
+E0156,Employee 156,Logistics,Richmond,Casual,MA000021,43.73,2023-04-01
+E0157,Employee 157,Retail,Richmond,Full-time,MA000021,34.45,2024-07-01
+E0158,Employee 158,Logistics,Richmond,Part-time,MA000021,39.13,2022-10-01
+E0159,Employee 159,Operations,Richmond,Casual,Clerks Award,32.98,2022-07-01
+E0160,Employee 160,Operations,Southbank,Full-time,Retail Award,33.5,2024-03-01
+E0161,Employee 161,Operations,Richmond,Casual,Retail Award,30.05,2025-09-01
+E0162,Employee 162,HR,Richmond,Full-time,Clerks Award,37.09,2024-11-01
+E0163,Employee 163,Customer Support,Melbourne CBD,Casual,Hospitality Award,32.88,2024-11-01
+E0164,Employee 164,Finance,Melbourne CBD,Part-time,Clerks Award,40.05,2023-03-01
+E0165,Employee 165,Logistics,Richmond,Part-time,MA000021,39.85,2022-07-01
+E0166,Employee 166,Retail,Docklands,Casual,Hospitality Award,28.46,2022-04-01
+E0167,Employee 167,Customer Support,Southbank,Full-time,Retail Award,31.78,2025-01-01
+E0168,Employee 168,Retail,Southbank,Part-time,Clerks Award,33.59,2025-08-01
+E0169,Employee 169,Logistics,Richmond,Full-time,MA000021,36.46,2023-05-01
+E0170,Employee 170,Customer Support,Southbank,Casual,Hospitality Award,32.65,2023-07-01
+E0171,Employee 171,Operations,Richmond,Full-time,Retail Award,32.29,2025-05-01
+E0172,Employee 172,HR,Richmond,Casual,Clerks Award,31.39,2024-01-01
+E0173,Employee 173,Operations,Docklands,Full-time,Clerks Award,35.9,2025-09-01
+E0174,Employee 174,Operations,Melbourne CBD,Part-time,MA000021,33.84,2025-01-01
+E0175,Employee 175,Finance,Docklands,Casual,MA000021,42.64,2023-03-01
+E0176,Employee 176,Retail,Southbank,Part-time,Hospitality Award,34.78,2025-11-01
+E0177,Employee 177,HR,Melbourne CBD,Part-time,Clerks Award,29.47,2024-05-01
+E0178,Employee 178,Finance,Richmond,Full-time,Retail Award,35.19,2023-09-01
+E0179,Employee 179,Retail,Docklands,Part-time,Clerks Award,39.52,2023-12-01
+E0180,Employee 180,Sales,Docklands,Casual,Clerks Award,40.33,2023-07-01
